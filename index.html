@@ -1,625 +1,75 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Duck Rush (Duck Rush Studio)</title>
-  <meta name="description" content="Official Privacy Policy for the Duck Rush mobile game, covering optional Google Play Games sign-in, voluntary rewarded ads for revives and mission skips, and player data rights." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Duck Rush handles Google Play Games data, saved progress, rewarded advertising, and your privacy choices.">
+  <link rel="canonical" href="https://parthiv2005.github.io/privacypolicy-duckrush/">
+  <title>Duck Rush Privacy Policy</title>
   <style>
-    body { background-color: #FFFDF7; color: #1E293B; font-family: "Inter", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
-    h1, h2, h3, h4, .font-display { font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif; }
-    section[id] { scroll-margin-top: 6.5rem; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    * { box-sizing: border-box; }
+    html { color-scheme: light; }
+    body { margin: 0; background: #fffcf2; color: #19333a; font: 1.0625rem/1.65 system-ui, sans-serif; }
+    header, main, footer { width: min(calc(100% - 2rem), 46rem); margin-inline: auto; }
+    header { padding: 1.15rem 0; border-bottom: 1px solid #d8e3d8; }
+    main { padding: 2.25rem 0 1.5rem; }
+    footer { padding: 1.15rem 0 2rem; border-top: 1px solid #d8e3d8; }
+    h1, h2 { line-height: 1.15; color: #10383b; }
+    h1 { font-size: clamp(2.25rem, 7vw, 3.5rem); margin: 0 0 0.5rem; letter-spacing: -0.045em; }
+    h2 { font-size: 1.5rem; margin: 2rem 0 0.8rem; }
+    p, ul, ol { margin: 0 0 1rem; }
+    li + li { margin-top: 0.7rem; }
+    a { color: #07564b; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #07564b; outline-offset: 3px; }
+    .updated { color: #465c56; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-slate-900">
-<div id="public-policy-root" class="flex-1 flex flex-col">
+<body>
+  <header><a href="https://parthiv2005.github.io/privacypolicy-duckrush/home/">Duck Rush home</a></header>
+  <main>
+    <h1>Duck Rush Privacy Policy</h1>
+    <p class="updated">Last updated <time datetime="2026-12-10">December 10, 2026</time></p>
+    <p>This policy explains how Duck Rush, the Android game listed on Google Play as Duck Rush: River Runner, handles information. You can play the core game without signing in. Questions and privacy requests can be sent to <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>.</p>
 
-    <!-- Top Brand Navigation Header -->
-    <header class="sticky top-0 z-30 bg-[#FFFDF7]/90 backdrop-blur-md border-b border-[#E2E8F0]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-4">
-        <!-- Custom SVG Duck Rush Emblem + Brand Title -->
-        <a href="#overview" class="flex items-center gap-3 group focus:outline-none">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-500 p-0.5 shadow-sm ring-1 ring-amber-500/30 group-hover:scale-105 transition-transform">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full rounded-[14px]" aria-label="Duck Rush Emblem">
-              <!-- Warm Sky / Golden Backdrop -->
-              <rect width="64" height="64" rx="14" fill="#FFFBEB"></rect>
-              <!-- Playful Rush Speed Lines -->
-              <path d="M8 22H18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M6 30H15" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M10 38H18" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"></path>
-              <!-- Pond-Blue Water Ripple Base -->
-              <path d="M6 48C13 44 19 52 26 48C33 44 39 52 46 48C51 45 55 47 58 48V58H6V48Z" fill="#0EA5E9"></path>
-              <path d="M12 53C18 50.5 23 55.5 29 53C35 50.5 40 55.5 46 53C50 51.5 53 52.5 56 53" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"></path>
-              <!-- Cheerful Duck Body & Head -->
-              <path d="M21 43C18.5 39 19.5 33 24 31.5C25 31.2 26.5 31 27.5 31C26 28.5 25.5 25 27 21.5C28.8 17.3 33.5 15 38.2 15.8C42.8 16.6 46 20.5 45.8 25.2C45.7 27.2 44.9 29 43.7 30.3C46.5 32.2 48 35.8 46.8 39.6C45.5 43.6 41.2 46 36.2 46H26.5C24.2 46 22.2 44.9 21 43Z" fill="#FBBF24" stroke="#D97706" stroke-width="2" stroke-linejoin="round"></path>
-              <!-- Wing Curve -->
-              <path d="M27.5 36.5C30.5 35.5 35.5 36.5 37.5 39.5C34.5 41.5 29.5 41.2 27.5 36.5Z" fill="#F59E0B"></path>
-              <!-- Orange Duck Beak -->
-              <path d="M45 23.5C48.5 23.2 53.5 24.2 54.2 26.5C54.8 28.5 50.2 29.8 44.8 29.2L45 23.5Z" fill="#F97316" stroke="#C2410C" stroke-width="1.8" stroke-linejoin="round"></path>
-              <!-- Eye & Catchlight -->
-              <circle cx="38.5" cy="22.5" r="2.6" fill="#1E293B"></circle>
-              <circle cx="39.3" cy="21.6" r="0.9" fill="#FFFFFF"></circle>
-            </svg>
-          </div>
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-slate-900">Duck Rush</span>
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-800 border border-sky-200">
-              Privacy Policy
-            </span>
-          </div>
-        </a>
+    <h2 id="local-data">Age and information on your device</h2>
+    <p>When you first play, Duck Rush asks your age to choose which features and ad settings apply. It saves only your age bracket on your device (under 13, 13–17, or 18 and over). Duck Rush uses that bracket to set age-treatment flags for Google’s advertising and consent tools. The game does not store or send the exact age you enter.</p>
+    <p>The game saves your progress on your device, including scores, mission progress, game currency, outfits, unlocks, and your Duck Passport name and selected in-game avatar. Audio settings stay on the device. Duck Rush can also keep a local copy of your previous progress when it restores a cloud save.</p>
 
-        <!-- Header Right Metadata & Quick Jump -->
-        <div class="flex items-center gap-3">
-          <div class="hidden sm:flex items-center gap-1.5 text-xs font-medium text-slate-600 bg-white px-3 py-1.5 rounded-full border border-[#E2E8F0]">
-            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-            <span>Effective: <strong class="font-semibold text-slate-800">November 12, 2026</strong></span>
-          </div>
-          <a href="#contact" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white hover:bg-sky-50 text-slate-800 hover:text-sky-700 border border-[#E2E8F0] transition">
-            <span>Contact Us</span>
-          </a>
-        </div>
-      </div>
+    <h2 id="play-games">Google Play Games data</h2>
+    <p>Play Games is available to players aged 13 and older. If your device already has a Play Games profile configured for this game, Google Play Games may sign you in automatically. You can also connect in Duck Rush. After sign-in, Duck Rush handles the following data.</p>
+    <ul>
+      <li><strong>Player ID, display name, and profile picture.</strong> Duck Rush uses the player ID to associate progress and leaderboard results with the correct Play Games profile. It stores the save owner’s player ID and a revision marker in app storage to manage sync. It uses your Play Games name and picture in the in-game profile. If your Duck Passport has no name and your Play Games name fits the game’s naming rules, Duck Rush can use it as your Passport name. That name can then be included in your cloud save. The Google profile picture is loaded for the in-game profile during play and is excluded from the cloud save.</li>
+      <li><strong>Cloud saves.</strong> Duck Rush sends a copy of your progress and Duck Passport name and selected in-game avatar to Google Play Games Saved Games. Google stores the save under your Play Games profile so Duck Rush can restore progress on compatible devices. The age bracket and audio settings are excluded from this save.</li>
+      <li><strong>Weekly leaderboard.</strong> Duck Rush sends qualifying run scores to Google Play Games. It reads public weekly leaderboard entries, including players’ Play Games names, ranks, and scores, to display the standings. It checks your weekly rank and score for outfit rewards. Other players may see your Play Games name, rank, and score on the public leaderboard according to your Play Games visibility settings.</li>
+    </ul>
+    <p>Duck Rush uses Google Play Games data for the profile, saving and restoring progress, displaying the leaderboard, and granting leaderboard rewards. Google handles sign-in and hosts the cloud saves and leaderboard under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Duck Rush has no separate account server for this data. It does not sell Google Play Games data, send it to advertising providers, or use it for advertising or training AI models.</p>
+    <p>Duck Rush’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 
-      <!-- Mobile Horizontal Quick-Jump Table of Contents -->
-      <div id="mobile-toc-bar" class="lg:hidden border-t border-[#E2E8F0] bg-white/95 px-4 py-2 overflow-x-auto no-scrollbar">
-        <nav aria-label="Mobile sections navigation" class="flex items-center gap-1.5 min-w-max">
-          <a href="#overview" data-toc-link="overview" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium hover:text-slate-900 transition bg-sky-50 text-sky-900 font-semibold border-sky-500">1. Overview</a>
-          <a href="#play-games" data-toc-link="play-games" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">2. Play Games</a>
-          <a href="#rewarded-ads" data-toc-link="rewarded-ads" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">3. Rewarded Ads</a>
-          <a href="#gameplay-diagnostics" data-toc-link="gameplay-diagnostics" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">4. Gameplay Data</a>
-          <a href="#data-safety" data-toc-link="data-safety" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">5. Data Safety</a>
-          <a href="#retention-deletion" data-toc-link="retention-deletion" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">6. Deletion &amp; Security</a>
-          <a href="#childrens-privacy" data-toc-link="childrens-privacy" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">7. Children</a>
-          <a href="#contact" data-toc-link="contact" class="toc-link px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 transition border-transparent">8. Contact</a>
-        </nav>
-      </div>
-    </header>
+    <h2 id="rewarded-ads">Rewarded ads and privacy choices</h2>
+    <p>Duck Rush offers optional Google AdMob video ads in exchange for in-game rewards, such as continuing a run or earning extra coins. Google’s Mobile Ads and User Messaging Platform SDKs handle ad delivery and applicable privacy choices. The ads SDK may collect or share information such as IP address, app and ad interactions, diagnostic information, and device identifiers. These are used for advertising, measurement, and fraud prevention. Depending on your age, device settings, and consent, identifiers may include an app set ID or the Android advertising ID.</p>
+    <p>Duck Rush flags ad requests as child-directed for players under 13 and uses under-age-of-consent settings for teens. It applies age-based ad content limits. Where Google provides an ad privacy form, you can review your choices from <strong>Privacy &amp; credits</strong> in Duck Rush. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
-    <!-- Main Two-Column Container -->
-    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <div class="flex flex-col lg:flex-row items-start gap-8 xl:gap-10">
+    <h2 id="sharing">Sharing a run</h2>
+    <p>Players aged 13 and older can use the Android share menu to send a run summary image. Duck Rush creates the image from the game results and writes a copy to the app cache. If you choose to share, Android gives the selected app temporary access to the image. That app handles the image under its own privacy policy.</p>
 
-        <!-- =============================================================== -->
-        <!-- LEFT SIDEBAR: STICKY TABLE OF CONTENTS (Desktop)                -->
-        <!-- =============================================================== -->
-        <aside class="hidden lg:block w-72 xl:w-80 shrink-0 sticky top-24">
-          <div class="bg-white border border-[#E2E8F0] rounded-2xl p-5 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
-              <span class="font-display font-bold text-xs uppercase tracking-wider text-slate-500">Table of Contents</span>
-              <span class="text-[11px] font-medium text-sky-600 bg-sky-50 px-2 py-0.5 rounded-md">8 Sections</span>
-            </div>
+    <h2 id="children">Children’s privacy</h2>
+    <p>Duck Rush keeps Play Games sign-in, cloud saves, public score submission, and run sharing turned off for players who select an age under 13. The game does not ask those players for contact details. Google’s ad tools receive child-directed settings as described above. Parents or guardians can contact us with questions or to request help with their child’s data.</p>
 
-            <nav aria-label="Privacy Policy Table of Contents" class="space-y-1">
-              <a href="#overview" data-toc-link="overview" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-50 hover:text-slate-900 border-l-2 transition bg-sky-50 text-sky-900 font-semibold border-sky-500">
-                <span class="toc-num w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 transition bg-sky-500 text-white">01</span>
-                <span class="truncate">Overview &amp; Effective Date</span>
-              </a>
+    <h2 id="data-controls">Security, retention, and deletion</h2>
+    <p>Duck Rush keeps local saves in Android app storage. Play Games data is accessed through Google’s authenticated SDK. The game checks the signed-in player before syncing progress for that profile.</p>
+    <ul>
+      <li><strong>On your device.</strong> Local data stays in app storage until you clear it or uninstall Duck Rush. A cached share image can also be removed by clearing the app’s cache. In Android Settings, open <strong>Apps → Duck Rush → Storage</strong> to clear the app’s storage or cache.</li>
+      <li><strong>In Google Play Games.</strong> Google manages cloud saves and leaderboard data under its own retention and deletion settings. Use <a href="https://support.google.com/googleplay/answer/9130646">Google’s instructions for deleting Play Games data for a specific game</a> and select Duck Rush. Clearing local storage by itself does not remove cloud data. To delete both copies, clear local storage and delete the game’s Play Games data before opening it again.</li>
+      <li><strong>Sign-in and visibility.</strong> Use your <a href="https://support.google.com/googleplay/answer/3129346">Google Play Games profile settings</a> to change your sign-in and profile visibility preferences.</li>
+      <li><strong>Help and requests.</strong> If you contact us, we use your email and the details you provide to answer your request. We keep that correspondence for as long as needed to handle the request and meet any legal obligations. For access or deletion help, email <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>.</li>
+    </ul>
 
-              <a href="#play-games" data-toc-link="play-games" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">02</span>
-                <span class="truncate">Google Play Games Login</span>
-              </a>
+    <h2 id="website">About this website</h2>
+    <p>These pages are public. The Duck Rush site has no sign-in, forms, ads, or analytics scripts. GitHub Pages hosts the site and logs visitor IP addresses for security. External services have their own privacy policies. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p>
 
-              <a href="#rewarded-ads" data-toc-link="rewarded-ads" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">03</span>
-                <span class="truncate">Rewarded Advertisements</span>
-              </a>
-
-              <a href="#gameplay-diagnostics" data-toc-link="gameplay-diagnostics" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">04</span>
-                <span class="truncate">Gameplay &amp; Diagnostics</span>
-              </a>
-
-              <a href="#data-safety" data-toc-link="data-safety" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">05</span>
-                <span class="truncate">Play Data Safety Table</span>
-              </a>
-
-              <a href="#retention-deletion" data-toc-link="retention-deletion" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">06</span>
-                <span class="truncate">Retention &amp; Account Deletion</span>
-              </a>
-
-              <a href="#childrens-privacy" data-toc-link="childrens-privacy" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">07</span>
-                <span class="truncate">Children’s Privacy</span>
-              </a>
-
-              <a href="#contact" data-toc-link="contact" class="toc-link group flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-l-2 border-transparent transition">
-                <span class="toc-num w-6 h-6 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0 transition">08</span>
-                <span class="truncate">Changes &amp; Contact</span>
-              </a>
-            </nav>
-
-            <!-- Quick Links Box -->
-            <div class="mt-5 pt-4 border-t border-slate-100 space-y-2">
-              <a href="#retention-deletion" class="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100/80 text-amber-900 border border-amber-200/70 transition">
-                <span>Data Deletion Guide</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium text-slate-600 hover:text-sky-700 hover:bg-sky-50 transition">
-                <span>Google Privacy Policy</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-        </aside>
-
-        <!-- =============================================================== -->
-        <!-- RIGHT COLUMN: READABLE PRIVACY POLICY DOCUMENT                  -->
-        <!-- =============================================================== -->
-        <article id="policy-document-body" class="flex-1 min-w-0 space-y-6 sm:space-y-8">
-
-          <!-- Hero Intro Card -->
-          <div class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_2px_14px_-3px_rgba(15,23,42,0.05)] relative overflow-hidden">
-            <!-- Subtle decorative pond/amber corner glow -->
-            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-amber-100/60 blur-2xl pointer-events-none"></div>
-            <div class="absolute -bottom-20 -left-16 w-52 h-52 rounded-full bg-sky-100/60 blur-2xl pointer-events-none"></div>
-
-            <div class="relative">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200/80 mb-4">
-                <span>Official Game Privacy Notice</span>
-                <span class="text-amber-400">•</span>
-                <span>Android &amp; Google Play</span>
-              </div>
-
-              <h1 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight">
-                Duck Rush Privacy Policy
-              </h1>
-
-              <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                Transparent, player-first details on how <strong class="font-semibold text-slate-800">Duck Rush Studio</strong> handles your game progress, optional Google Play Games sign-in, and voluntary rewarded video ads.
-              </p>
-
-              <!-- Key Highlights Pills -->
-              <div class="mt-6 pt-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#FFFDF7] border border-slate-200/80">
-                  <span class="w-8 h-8 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-slate-800">Optional Sign-In</div>
-                    <div class="text-[11px] text-slate-500">Play offline anytime</div>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#FFFDF7] border border-slate-200/80">
-                  <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-slate-800">Opt-In Rewarded Ads</div>
-                    <div class="text-[11px] text-slate-500">Only for revives &amp; skips</div>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#FFFDF7] border border-slate-200/80">
-                  <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-slate-800">Encrypted Transit</div>
-                    <div class="text-[11px] text-slate-500">TLS/HTTPS protected</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 1: OVERVIEW & EFFECTIVE DATE                          -->
-          <!-- ============================================================= -->
-          <section id="overview" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 font-display font-bold text-sm flex items-center justify-center shrink-0">01</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Overview &amp; Effective Date</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                <strong class="font-semibold text-slate-800">Effective Date:</strong> <span class="font-medium text-slate-800">November 12, 2026</span>
-              </p>
-              <p>
-                Welcome to <strong class="font-semibold text-slate-800">Duck Rush</strong>, a mobile arcade game developed and published by <strong class="font-semibold text-slate-800">Duck Rush Studio</strong> (“we,” “our,” or “us”). We respect your privacy and are committed to being transparent about the limited data processed when you play Duck Rush on Android devices.
-              </p>
-              <p>
-                You can play the core Duck Rush experience offline without creating an account or sharing personal details. Data is only processed when you choose to connect <strong class="font-semibold text-slate-800">Google Play Games Services</strong> (for cloud saves, achievements, and leaderboards), choose to watch a <strong class="font-semibold text-slate-800">voluntary Rewarded Video Ad</strong> (to revive your duck or skip a mission), or when standard anonymous crash diagnostics are generated to keep the game running smoothly.
-              </p>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 2: INFORMATION COLLECTED VIA GOOGLE PLAY GAMES LOGIN  -->
-          <!-- ============================================================= -->
-          <section id="play-games" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-800 font-display font-bold text-sm flex items-center justify-center shrink-0">02</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Information Collected via Google Play Games Login</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                Duck Rush integrates <strong class="font-semibold text-slate-800">Google Play Games Services</strong> to offer optional social and cloud-sync features. Signing in with Google Play Games is <strong class="font-semibold text-slate-800">completely optional</strong>—if you decline or sign out, you can still play Duck Rush locally on your device.
-              </p>
-
-              <div class="bg-[#FFFDF7] border border-slate-200/90 rounded-xl p-4 sm:p-5">
-                <h3 class="font-display font-bold text-sm sm:text-base text-slate-900 mb-2.5">Data Accessed When You Sign In</h3>
-                <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600">
-                  <li class="flex items-start gap-2.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0"></span>
-                    <span><strong class="font-semibold text-slate-800">Gamer Tag (Display Name) &amp; Avatar:</strong> Your public Play Games nickname and profile icon, shown in-game and on public or friends leaderboards.</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0"></span>
-                    <span><strong class="font-semibold text-slate-800">Play Games Player ID:</strong> A unique platform identifier generated by Google Play Games to associate your game save with your Play Games profile (we do not receive your Gmail password).</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0"></span>
-                    <span><strong class="font-semibold text-slate-800">Cloud Save Progress:</strong> Stage completion, unlocked duck characters/items, mission milestones, and currency balances stored via Google Play Saved Games.</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0"></span>
-                    <span><strong class="font-semibold text-slate-800">Achievements &amp; Leaderboard Scores:</strong> Unlocked trophies and high-score records submitted to Google Play Games leaderboards.</span>
-                  </li>
-                </ul>
-              </div>
-
-              <p>
-                <strong class="font-semibold text-slate-800">Purpose of Processing:</strong> We use this information solely to sync your game progress across Android devices, display your ranking on leaderboards, and track unlocked achievements.
-              </p>
-
-              <p>
-                Google Play Games Services is governed by Google’s own privacy practices. You can review the official{" "}
-                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="font-semibold text-sky-600 hover:text-sky-700 underline decoration-sky-300 underline-offset-2">
-                  Google Privacy Policy (https://policies.google.com/privacy)
-                </a>
-                {" "}for further details.
-              </p>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 3: REWARDED ADVERTISEMENTS (REVIVES & MISSION SKIPS)  -->
-          <!-- ============================================================= -->
-          <section id="rewarded-ads" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 font-display font-bold text-sm flex items-center justify-center shrink-0">03</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Rewarded Advertisements (Revives &amp; Mission Skips)</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                Duck Rush includes <strong class="font-semibold text-slate-800">voluntary, opt-in Rewarded Video Advertisements</strong> powered by <strong class="font-semibold text-slate-800">Google AdMob</strong>. These ads only play when you explicitly tap a reward prompt in the game to:
-              </p>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-                <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200/80">
-                  <div class="font-display font-bold text-sm text-amber-950 mb-1">1. Revive Your Duck</div>
-                  <p class="text-xs sm:text-sm text-amber-900/80 leading-relaxed">
-                    Continue your current run immediately after crashing into an obstacle instead of restarting from the beginning.
-                  </p>
-                </div>
-                <div class="p-4 rounded-xl bg-sky-50/70 border border-sky-200/80">
-                  <div class="font-display font-bold text-sm text-sky-950 mb-1">2. Skip Challenging Missions</div>
-                  <p class="text-xs sm:text-sm text-sky-900/80 leading-relaxed">
-                    Bypass a tough mission objective and advance smoothly to the next challenge when you choose to watch a video.
-                  </p>
-                </div>
-              </div>
-
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 pt-2">Data Processed by Advertising Partners</h3>
-              <p>
-                When you request or watch a rewarded advertisement, <strong class="font-semibold text-slate-800">Google AdMob</strong> may automatically collect and process the following technical and advertising signals:
-              </p>
-
-              <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600">
-                <li class="flex items-start gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500 mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold text-slate-800">Android Advertising ID (AAID):</strong> A user-resettable device identifier used to serve ads, cap ad frequency, and measure ad performance.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500 mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold text-slate-800">IP Address:</strong> Used to infer coarse geographic location (such as country or city) for regional compliance and to detect and block invalid traffic or ad fraud.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500 mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold text-slate-800">Device &amp; App Diagnostics:</strong> Device manufacturer/model, Android OS version, screen dimensions, language settings, and basic ad interaction timestamps.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500 mt-2 shrink-0"></span>
-                  <span><strong class="font-semibold text-slate-800">Ad-Completion Verification Signals:</strong> Technical callback signals confirming that you finished watching the rewarded video so Duck Rush can securely grant your in-game revive or mission skip.</span>
-                </li>
-              </ul>
-
-              <!-- Opt-Out & AAID Reset Instructions Callout -->
-              <div class="bg-[#FFFDF7] border border-slate-200 rounded-xl p-4 sm:p-5 mt-3">
-                <h4 class="font-display font-bold text-sm sm:text-base text-slate-900 mb-1.5">How to Opt Out of Personalized Ads or Reset Your Advertising ID</h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  You have full control over advertising identifiers on your Android device. At any time, open your device’s <strong class="font-semibold text-slate-800">Settings → Google → All services (or Privacy) → Ads</strong>, where you can tap <strong class="font-semibold text-slate-800">Reset advertising ID</strong>, <strong class="font-semibold text-slate-800">Delete advertising ID</strong>, or opt out of Ads Personalization. If you delete or reset your AAID, you can still watch rewarded ads for revives and mission skips using non-personalized contextual ads.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 4: GAMEPLAY DATA & CRASH DIAGNOSTICS                  -->
-          <!-- ============================================================= -->
-          <section id="gameplay-diagnostics" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-800 font-display font-bold text-sm flex items-center justify-center shrink-0">04</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Gameplay Data &amp; Crash Diagnostics</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                <strong class="font-semibold text-slate-800">Local Device Storage:</strong> Duck Rush stores your active mission progress, unlocked ducks, high scores, and audio/control preferences locally on your device’s internal app storage so you can resume playing instantaneously—even without an internet connection.
-              </p>
-              <p>
-                <strong class="font-semibold text-slate-800">Anonymous Crash &amp; Performance Metrics:</strong> To diagnose bugs, prevent freezes, and optimize frame rates across different Android phones and tablets, Duck Rush receives aggregated, anonymous crash logs, Application Not Responding (ANR) traces, and performance metrics through <strong class="font-semibold text-slate-800">Google Play / Android Vitals</strong>. These diagnostics do not identify you personally.
-              </p>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 5: GOOGLE PLAY DATA SAFETY OVERVIEW TABLE             -->
-          <!-- ============================================================= -->
-          <section id="data-safety" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 font-display font-bold text-sm flex items-center justify-center shrink-0">05</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Google Play Data Safety Overview</h2>
-            </div>
-
-            <p class="text-[15px] sm:text-base text-slate-600 leading-relaxed mb-5">
-              For transparency and alignment with the Google Play Store Data Safety section, the table below summarizes the categories of data processed by Duck Rush:
-            </p>
-
-            <div class="overflow-x-auto rounded-xl border border-[#E2E8F0]">
-              <table class="w-full text-left border-collapse min-w-[640px]">
-                <thead>
-                  <tr class="bg-slate-50 border-b border-[#E2E8F0] text-xs font-display font-bold uppercase tracking-wider text-slate-700">
-                    <th class="py-3.5 px-4">Data Category</th>
-                    <th class="py-3.5 px-4">Specific Data Points</th>
-                    <th class="py-3.5 px-4">Purpose</th>
-                    <th class="py-3.5 px-4">Shared With Third Parties</th>
-                    <th class="py-3.5 px-4">User Control</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-slate-200/80 text-sm text-slate-600">
-                  <tr class="hover:bg-[#FFFDF7] transition-colors">
-                    <td class="py-3.5 px-4 font-semibold text-slate-900 align-top">
-                      Personal Info<br>
-                      <span class="text-xs font-normal text-slate-500">(Play Games Profile)</span>
-                    </td>
-                    <td class="py-3.5 px-4 align-top">Gamer Tag (Display Name), Avatar, Play Games Player ID</td>
-                    <td class="py-3.5 px-4 align-top">App Functionality (Profile display, leaderboards &amp; cloud sync)</td>
-                    <td class="py-3.5 px-4 align-top">Google Play Games Services</td>
-                    <td class="py-3.5 px-4 align-top">
-                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">Optional (Opt-In)</span>
-                    </td>
-                  </tr>
-
-                  <tr class="hover:bg-[#FFFDF7] transition-colors">
-                    <td class="py-3.5 px-4 font-semibold text-slate-900 align-top">
-                      App Activity
-                    </td>
-                    <td class="py-3.5 px-4 align-top">Cloud save progress, achievements, leaderboard scores, rewarded ad completion signals</td>
-                    <td class="py-3.5 px-4 align-top">App Functionality &amp; In-Game Reward Verification (Revives / Skips)</td>
-                    <td class="py-3.5 px-4 align-top">Google Play Games Services, <span>Google AdMob</span></td>
-                    <td class="py-3.5 px-4 align-top">
-                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">Optional / Voluntary</span>
-                    </td>
-                  </tr>
-
-                  <tr class="hover:bg-[#FFFDF7] transition-colors">
-                    <td class="py-3.5 px-4 font-semibold text-slate-900 align-top">
-                      Device or Other IDs
-                    </td>
-                    <td class="py-3.5 px-4 align-top">Android Advertising ID (AAID), coarse IP address</td>
-                    <td class="py-3.5 px-4 align-top">Advertising, Frequency Capping &amp; Invalid-Traffic Prevention</td>
-                    <td class="py-3.5 px-4 align-top"><span>Google AdMob</span></td>
-                    <td class="py-3.5 px-4 align-top">
-                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">Opt-In Ads; Resettable AAID</span>
-                    </td>
-                  </tr>
-
-                  <tr class="hover:bg-[#FFFDF7] transition-colors">
-                    <td class="py-3.5 px-4 font-semibold text-slate-900 align-top">
-                      App Info &amp; Performance
-                    </td>
-                    <td class="py-3.5 px-4 align-top">Crash logs, ANR traces, device model &amp; OS version</td>
-                    <td class="py-3.5 px-4 align-top">Analytics &amp; App Stability</td>
-                    <td class="py-3.5 px-4 align-top">Google Play / Android Vitals</td>
-                    <td class="py-3.5 px-4 align-top">
-                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">Anonymous Diagnostics</span>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 6: DATA RETENTION, SECURITY & ACCOUNT DELETION        -->
-          <!-- ============================================================= -->
-          <section id="retention-deletion" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-800 font-display font-bold text-sm flex items-center justify-center shrink-0">06</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Data Retention, Security &amp; Account Deletion</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                <strong class="font-semibold text-slate-800">Encryption in Transit:</strong> All network communications between Duck Rush, Google Play Games Services, and <span class="font-medium text-slate-800">Google AdMob</span> are encrypted in transit using industry-standard <strong class="font-semibold text-slate-800">TLS / HTTPS</strong> protocols.
-              </p>
-
-              <p>
-                <strong class="font-semibold text-slate-800">Data Retention:</strong> Local game saves remain stored on your Android device until you clear the app’s storage or uninstall Duck Rush. Cloud saves and leaderboard entries tied to your Google Play Games account remain stored in Google Play Games Services until you delete them or disconnect the game.
-              </p>
-
-              <div class="bg-[#FFFDF7] border border-slate-200 rounded-xl p-5 space-y-3">
-                <h3 class="font-display font-bold text-base text-slate-900">How to Disconnect Google Play Games &amp; Delete Your Data</h3>
-                <p class="text-sm text-slate-600">
-                  In compliance with Google Play Data Deletion requirements, GDPR, and CCPA/CPRA, you can delete your Duck Rush data at any time using the steps below:
-                </p>
-
-                <ol class="space-y-2.5 text-sm text-slate-700 list-decimal list-inside">
-                  <li>
-                    <strong class="font-semibold text-slate-900">Clear Local Device Data:</strong> Open your Android device’s <span class="font-medium">Settings → Apps → Duck Rush → Storage → Clear Storage / Clear Data</span>, or uninstall the app.
-                  </li>
-                  <li>
-                    <strong class="font-semibold text-slate-900">Delete Google Play Games Cloud Data &amp; Revoke Access:</strong> Open the <span class="font-medium">Google Play Games</span> app on your device, tap <span class="font-medium">More (⋮) → Settings → Delete Play Games account &amp; data</span>, locate <span class="font-medium">Duck Rush</span>, and tap <span class="font-medium">Delete</span>. You may also revoke access anytime via <span class="font-medium">Google Account → Security → Third-party apps &amp; services</span>.
-                  </li>
-                  <li>
-                    <strong class="font-semibold text-slate-900">Request Direct Deletion Assistance:</strong> Email us at{" "}
-                    <a href="mailto:privacy@duckrushgame.com" class="font-semibold text-sky-600 hover:text-sky-700 underline decoration-sky-300 underline-offset-2">privacy@duckrushgame.com</a>{" "}
-                    with the subject line <span class="font-medium">“Duck Rush Data Deletion Request”</span> (including your Play Games Gamer Tag if applicable). We will confirm deletion or fulfillment of your privacy rights within 30 days.
-                  </li>
-                </ol>
-              </div>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 7: CHILDREN'S PRIVACY                                 -->
-          <!-- ============================================================= -->
-          <section id="childrens-privacy" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 font-display font-bold text-sm flex items-center justify-center shrink-0">07</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Children’s Privacy</h2>
-            </div>
-
-            <div class="space-y-4 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                <strong class="font-semibold text-slate-800">Duck Rush Studio</strong> is committed to protecting the privacy of young players in accordance with applicable laws, including the Children’s Online Privacy Protection Act (COPPA) and GDPR-K.
-              </p>
-              <p>
-                We do not knowingly collect personal contact information directly from children under the age of 13 (or the applicable age of digital consent in your country) without verifiable parental consent. Where required by regional regulations or age-gate settings, advertising requests are restricted to non-personalized, contextual ads.
-              </p>
-              <p>
-                If you are a parent or legal guardian and believe your child has shared personal information through third-party platform services while playing Duck Rush, please contact us at{" "}
-                <a href="mailto:privacy@duckrushgame.com" class="font-semibold text-sky-600 hover:text-sky-700 underline decoration-sky-300 underline-offset-2">privacy@duckrushgame.com</a>{" "}
-                so we can promptly assist with review and deletion.
-              </p>
-            </div>
-          </section>
-
-          <!-- ============================================================= -->
-          <!-- SECTION 8: CHANGES TO THIS POLICY & CONTACT INFORMATION       -->
-          <!-- ============================================================= -->
-          <section id="contact" class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-[0_2px_12px_-3px_rgba(15,23,42,0.04)]">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-800 font-display font-bold text-sm flex items-center justify-center shrink-0">08</span>
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Changes to This Policy &amp; Contact Information</h2>
-            </div>
-
-            <div class="space-y-5 text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              <p>
-                We may update this Privacy Policy from time to time to reflect new game features, platform updates, or legal requirements. When we make changes, we will update the <strong class="font-semibold text-slate-800">Effective Date</strong> at the top of this page and, for material updates, provide an in-app or Google Play Store listing notice.
-              </p>
-
-              <!-- Contact Details Card -->
-              <div class="rounded-2xl bg-gradient-to-br from-[#FFFDF7] to-sky-50/40 border border-slate-200 p-5 sm:p-6">
-                <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-3">Developer &amp; Privacy Contact</h3>
-                <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                  <div>
-                    <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Developer / Studio</dt>
-                    <dd class="mt-1 font-semibold text-slate-900">Duck Rush Studio</dd>
-                  </div>
-
-                  <div>
-                    <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Support &amp; Privacy Email</dt>
-                    <dd class="mt-1">
-                      <a href="mailto:parthivraju2005@gmail.com" class="font-semibold text-sky-600 hover:text-sky-700 underline decoration-sky-300 underline-offset-2">privacy@duckrushgame.com</a>
-                    </dd>
-                  </div>
-
-                  <div>
-                    <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Game Title &amp; Platform</dt>
-                    <dd class="mt-1 font-medium text-slate-800">Duck Rush (Android / Google Play)</dd>
-                  </div>
-
-                  <div>
-                    <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Country / Jurisdiction</dt>
-                    <dd class="mt-1 font-medium text-slate-800">United States</dd>
-                  </div>
-                </dl>
-              </div>
-            </div>
-          </section>
-
-        </article>
-      </div>
-    </main>
-
-    <!-- Public Footer -->
-    <footer class="border-t border-[#E2E8F0] bg-white mt-12">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500">
-        <div class="flex items-center gap-2.5">
-          <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-          <span>© <span id="footer-year">2026</span> <strong class="font-semibold text-slate-700">Duck Rush Studio</strong>. All rights reserved.</span>
-        </div>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="#overview" class="hover:text-slate-900 transition">Back to Top ↑</a>
-          <span class="text-slate-300">•</span>
-          <a href="mailto:privacy@duckrushgame.com" class="hover:text-sky-600 transition">privacy@duckrushgame.com</a>
-        </div>
-      </div>
-    </footer>
-  </div>
-<script>
-  (function () {
-    var sections = Array.prototype.slice.call(document.querySelectorAll("article section[id]"));
-    var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc-link"));
-    function setActiveToc(sectionId) {
-      tocLinks.forEach(function (link) {
-        var isMatch = link.getAttribute("data-toc-link") === sectionId;
-        var numBadge = link.querySelector(".toc-num");
-        if (isMatch) {
-          link.classList.add("bg-sky-50", "text-sky-900", "font-semibold", "border-sky-500");
-          link.classList.remove("text-slate-600", "border-transparent");
-          if (numBadge) {
-            numBadge.classList.add("bg-sky-500", "text-white");
-            numBadge.classList.remove("bg-slate-100", "text-slate-600");
-          }
-        } else {
-          link.classList.remove("bg-sky-50", "text-sky-900", "font-semibold", "border-sky-500");
-          link.classList.add("text-slate-600", "border-transparent");
-          if (numBadge) {
-            numBadge.classList.remove("bg-sky-500", "text-white");
-            numBadge.classList.add("bg-slate-100", "text-slate-600");
-          }
-        }
-      });
-    }
-    function updateActive() {
-      var pos = window.scrollY + 150;
-      var currentId = sections.length ? sections[0].id : "overview";
-      for (var i = 0; i < sections.length; i++) {
-        if (sections[i].offsetTop <= pos) currentId = sections[i].id;
-      }
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24 && sections.length) {
-        currentId = sections[sections.length - 1].id;
-      }
-      setActiveToc(currentId);
-    }
-    window.addEventListener("scroll", updateActive, { passive: true });
-    window.addEventListener("load", updateActive);
-    updateActive();
-  })();
-</script>
+    <h2 id="changes">Policy updates</h2>
+    <p>We update this policy and its date when our privacy practices change. If we change how we use Google user data, we will inform affected users and obtain any consent required before using the data for the new purpose.</p>
+  </main>
+  <footer><a href="https://parthiv2005.github.io/privacypolicy-duckrush/home/">Duck Rush home</a></footer>
 </body>
 </html>
