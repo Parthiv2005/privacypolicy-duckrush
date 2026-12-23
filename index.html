@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How Duck Rush handles Google Play Games data, saved progress, rewarded advertising, and your privacy choices.">
+  <meta name="description" content="How Duck Rush handles children’s privacy, analytics, crash reports, rewarded ads, Google Play Games data, and your privacy choices.">
   <link rel="canonical" href="https://parthiv2005.github.io/privacypolicy-duckrush/">
   <title>Duck Rush Privacy Policy</title>
   <style>
@@ -22,18 +22,55 @@
     a { color: #07564b; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
     a:focus-visible { outline: 3px solid #07564b; outline-offset: 3px; }
     .updated { color: #465c56; }
+    .table { overflow-x: auto; margin-bottom: 1rem; }
+    .table:focus-visible { outline: 3px solid #07564b; outline-offset: 3px; }
+    table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: 0.95rem; line-height: 1.4; }
+    th, td { padding: 0.6rem 0.75rem 0.6rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid #d8e3d8; }
+    tbody th { font-weight: 600; }
   </style>
 </head>
 <body>
   <header><a href="https://parthiv2005.github.io/privacypolicy-duckrush/home/">Duck Rush home</a></header>
   <main>
     <h1>Duck Rush Privacy Policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-10">December 10, 2026</time></p>
-    <p>This policy explains how Duck Rush, the Android game listed on Google Play as Duck Rush: River Runner, handles information. You can play the core game without signing in. Questions and privacy requests can be sent to <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>.</p>
+    <p class="updated">Last updated <time datetime="2026-12-22">December 22, 2026</time></p>
+    <p>This policy explains how Duck Rush, the Android game published on Google Play by EchoBreaker as Duck Rush: 3D River Runner, handles information. You can play the core game without signing in or giving us your name or contact details. Questions and privacy requests can be sent to <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>.</p>
+
+    <h2 id="summary">What is on for each age group</h2>
+    <p>Duck Rush is made for children and is also played by teens and adults. It asks for an age before any of the services below start. Until that question is answered, they all stay off.</p>
+    <div class="table" role="region" aria-label="Services by age group" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Service</th><th scope="col">Under 13</th><th scope="col">13–17</th><th scope="col">18 and over</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Optional rewarded ads (Google AdMob)</th><td>Yes, child-directed</td><td>Yes, with teen protections</td><td>Yes</td></tr>
+          <tr><th scope="row">Analytics (Google Analytics for Firebase)</th><td>Off</td><td>On</td><td>On</td></tr>
+          <tr><th scope="row">Crash reports (Firebase Crashlytics)</th><td>Off</td><td>On</td><td>On</td></tr>
+          <tr><th scope="row">Install measurement (Meta)</th><td>Off</td><td>On, without the advertising ID</td><td>On</td></tr>
+          <tr><th scope="row">Google Play Games and run sharing</th><td>Off</td><td>Available</td><td>Available</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="children">Children’s privacy</h2>
+    <p>For players who select an age under 13, analytics, crash reports, Meta install measurement, Play Games sign-in, cloud saves, public score submission, and run sharing all stay off. Their progress is saved only on the device. The game does not ask them for a name, email address, or other contact details. A nickname typed into the Duck Passport also stays on the device.</p>
+    <p>The one outside service used for these players is Google’s advertising software, which provides the optional reward videos. Duck Rush marks every ad request from this group as child-directed and limits ads to a G rating. Google states that this setting turns off interest-based and remarketing ads and prevents the Android advertising ID from being sent. To deliver ads, limit repeats, measure them, and prevent fraud, Google can still receive the information described under <a href="#rewarded-ads">Rewarded ads</a>, such as an IP address, app set ID, ad interactions, and diagnostic information. A child never has to watch an ad to play.</p>
+    <p>Parents and guardians can ask what information we hold about their child, ask us to delete it, or refuse further collection by emailing <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>. Uninstalling the game stops all further collection. If a child entered an older age by mistake, clear the app’s storage and choose the correct age when the game asks again. This also erases progress saved on the device.</p>
 
     <h2 id="local-data">Age and information on your device</h2>
-    <p>When you first play, Duck Rush asks your age to choose which features and ad settings apply. It saves only your age bracket on your device (under 13, 13–17, or 18 and over). Duck Rush uses that bracket to set age-treatment flags for Google’s advertising and consent tools. The game does not store or send the exact age you enter.</p>
+    <p>When you first play, Duck Rush asks your age to choose which features and ad settings apply. It saves only your age bracket on your device (under 13, 13–17, or 18 and over). The game does not store or send the exact age you enter. It uses the bracket to set age-treatment flags for Google’s advertising and consent tools. For players aged 13 and older, the bracket is also included in analytics and crash reports.</p>
     <p>The game saves your progress on your device, including scores, mission progress, game currency, outfits, unlocks, and your Duck Passport name and selected in-game avatar. Audio settings stay on the device. Duck Rush can also keep a local copy of your previous progress when it restores a cloud save.</p>
+    <p>If you allow notifications, Duck Rush can tell you when an egg is ready to hatch. These reminders are scheduled on your device and do not use a messaging server.</p>
+
+    <h2 id="analytics">Analytics and crash reports (13 and older)</h2>
+    <p>For players aged 13 and older, Duck Rush uses two Google services to understand how the game is played and to find faults.</p>
+    <ul>
+      <li><strong>Google Analytics for Firebase.</strong> This records play activity such as tutorial steps, runs, distance, scores, what ended a run, coins and items earned or spent, eggs, screens opened, and use of rewarded ads. It also records your age bracket, whether Play Games is connected, basic device and app details, sessions, and an approximate location, such as a city, derived from your IP address. It uses a random app-instance ID. We do not attach your name, Play Games ID, or Duck Passport name. Events noted during a first run wait in memory until the age question is answered; for players under 13 they are discarded. Advertising features are turned off in Analytics.</li>
+      <li><strong>Firebase Crashlytics.</strong> If the game crashes, this sends technical details about the crash, the device, and what the game was doing, including your age bracket, with random installation IDs.</li>
+    </ul>
+    <p>Google processes this information for us under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>.</p>
+
+    <h2 id="meta">Install measurement by Meta (13 and older)</h2>
+    <p>Duck Rush includes the Facebook SDK from Meta to measure installs that come from advertising. It never starts for players under 13. For players aged 13 and older it sends Meta app activity, such as installs and opens, with device and app details, an IP address, and app or device identifiers. The Android advertising ID is included only for adults. You do not need a Facebook account, and the game does not use Facebook login. Meta handles this information under the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> and may use it for its own purposes, including advertising.</p>
 
     <h2 id="play-games">Google Play Games data</h2>
     <p>Play Games is available to players aged 13 and older. If your device already has a Play Games profile configured for this game, Google Play Games may sign you in automatically. You can also connect in Duck Rush. After sign-in, Duck Rush handles the following data.</p>
@@ -46,20 +83,20 @@
     <p>Duck Rush’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 
     <h2 id="rewarded-ads">Rewarded ads and privacy choices</h2>
-    <p>Duck Rush offers optional Google AdMob video ads in exchange for in-game rewards, such as continuing a run or earning extra coins. Google’s Mobile Ads and User Messaging Platform SDKs handle ad delivery and applicable privacy choices. The ads SDK may collect or share information such as IP address, app and ad interactions, diagnostic information, and device identifiers. These are used for advertising, measurement, and fraud prevention. Depending on your age, device settings, and consent, identifiers may include an app set ID or the Android advertising ID.</p>
-    <p>Duck Rush flags ad requests as child-directed for players under 13 and uses under-age-of-consent settings for teens. It applies age-based ad content limits. Where Google provides an ad privacy form, you can review your choices from <strong>Privacy &amp; credits</strong> in Duck Rush. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+    <p>Duck Rush offers optional Google AdMob video ads in exchange for in-game rewards, such as continuing a run or earning extra coins. Google’s Mobile Ads and User Messaging Platform SDKs handle ad delivery and applicable privacy choices. The ads SDK may collect or share information such as IP address, app and ad interactions, diagnostic information, and device identifiers. These are used for advertising, measurement, and fraud prevention. An IP address can be used to estimate a general location. Identifiers can include an app set ID and, for adults, the Android advertising ID, depending on device settings and consent.</p>
+    <p>Duck Rush flags ad requests as child-directed for players under 13 and uses under-age-of-consent settings for teens. Google states that both settings turn off personalized advertising and prevent the Android advertising ID from being sent. It applies age-based ad content limits. Where Google provides an ad privacy form, you can review your choices from <strong>Privacy &amp; credits</strong> in Duck Rush. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
     <h2 id="sharing">Sharing a run</h2>
     <p>Players aged 13 and older can use the Android share menu to send a run summary image. Duck Rush creates the image from the game results and writes a copy to the app cache. If you choose to share, Android gives the selected app temporary access to the image. That app handles the image under its own privacy policy.</p>
 
-    <h2 id="children">Children’s privacy</h2>
-    <p>Duck Rush keeps Play Games sign-in, cloud saves, public score submission, and run sharing turned off for players who select an age under 13. The game does not ask those players for contact details. Google’s ad tools receive child-directed settings as described above. Parents or guardians can contact us with questions or to request help with their child’s data.</p>
-
     <h2 id="data-controls">Security, retention, and deletion</h2>
-    <p>Duck Rush keeps local saves in Android app storage. Play Games data is accessed through Google’s authenticated SDK. The game checks the signed-in player before syncing progress for that profile.</p>
+    <p>Duck Rush keeps local saves in Android app storage. Information sent to the services above is encrypted in transit. Play Games data is accessed through Google’s authenticated SDK. The game checks the signed-in player before syncing progress for that profile.</p>
     <ul>
       <li><strong>On your device.</strong> Local data stays in app storage until you clear it or uninstall Duck Rush. A cached share image can also be removed by clearing the app’s cache. In Android Settings, open <strong>Apps → Duck Rush → Storage</strong> to clear the app’s storage or cache.</li>
       <li><strong>In Google Play Games.</strong> Google manages cloud saves and leaderboard data under its own retention and deletion settings. Use <a href="https://support.google.com/googleplay/answer/9130646">Google’s instructions for deleting Play Games data for a specific game</a> and select Duck Rush. Clearing local storage by itself does not remove cloud data. To delete both copies, clear local storage and delete the game’s Play Games data before opening it again.</li>
+      <li><strong>Analytics and crash reports.</strong> Google Analytics keeps user-level event data for a limited period set in our project, up to 14 months; combined statistics can be kept longer. Crashlytics keeps crash details and their identifiers for 90 days before starting to remove them. Clearing the app’s storage or uninstalling ends the link to the old random IDs. Because these records do not contain your name or email address, we may be unable to find yours without extra technical details.</li>
+      <li><strong>Advertising ID.</strong> You can delete or reset it in Android Settings, usually under <strong>Privacy → Ads</strong>.</li>
+      <li><strong>Advertising and Meta data.</strong> Google and Meta keep information they receive under their own policies, linked above.</li>
       <li><strong>Sign-in and visibility.</strong> Use your <a href="https://support.google.com/googleplay/answer/3129346">Google Play Games profile settings</a> to change your sign-in and profile visibility preferences.</li>
       <li><strong>Help and requests.</strong> If you contact us, we use your email and the details you provide to answer your request. We keep that correspondence for as long as needed to handle the request and meet any legal obligations. For access or deletion help, email <a href="mailto:parthivraju2005@gmail.com">parthivraju2005@gmail.com</a>.</li>
     </ul>
